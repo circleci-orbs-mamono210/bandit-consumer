@@ -1,0 +1,9 @@
+version: 2.1
+
+orbs:
+  bandit: orbss/bandit@dev:275901b9f3de72367d8fc048b762b3539c939f78
+
+workflows:
+  scan-consumer:
+    jobs:
+      - bandit/scan
